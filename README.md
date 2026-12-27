@@ -1,4 +1,4 @@
-# 无限背包 (Infinite Inventory)
+# Infinite Inventory (无限背包) — Minecraft Forge 1.20.1
 
 Minecraft物品存储模组，提供分页式无限背包与全局无限堆叠。
 
