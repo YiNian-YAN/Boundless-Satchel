@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.yinian.infiniteinventory.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "infiniteinventory.refmap.json",
+  "mixins": [
+    "CompoundContainerMixin",
+    "ContainerMixin",
+    "ContainersMixin",
+    "EntityEquipmentInvWrapperMixin",
+    "FriendlyByteBufMixin",
+    "InventoryMixin",
+    "InvWrapperMixin",
+    "ItemEntityMixin",
+    "ItemMixin",
+    "ItemStackHandlerMixin",
+    "ItemStackMixin",
+    "ServerGamePacketListenerImplMixin",
+    "ShulkerItemStackInvWrapperMixin",
+    "SidedInvWrapperMixin",
+    "SlotMixin"
+  ],
+  "client": [
+    "GuiGraphicsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
