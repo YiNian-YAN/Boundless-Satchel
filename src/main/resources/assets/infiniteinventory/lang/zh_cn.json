@@ -27,5 +27,16 @@
   "gui.infiniteinventory.trash_short": "丢入销毁",
   "gui.infiniteinventory.trash_hint": "把物品放进来即可销毁；也可在物品上按 Delete 或 Shift+右键 快捷销毁",
   "gui.infiniteinventory.destroy_hint": "Shift+右键 / Delete 快捷销毁",
-  "gui.infiniteinventory.inventory": "背包"
+  "gui.infiniteinventory.inventory": "背包",
+  "gui.infiniteinventory.crafting": "工作台",
+  "gui.infiniteinventory.craftable": "可合成",
+  "gui.infiniteinventory.recipe_prev": "上页",
+  "gui.infiniteinventory.recipe_next": "下页",
+  "gui.infiniteinventory.recipe_empty": "暂无可直接合成的配方",
+  "gui.infiniteinventory.recipe_hint_once": "左键：摆 1 份材料进工作台；Shift+左键：一次摆满",
+  "gui.infiniteinventory.recipe_hint_take": "再点击结果槽取成品；Shift+结果槽：一次合成全部",
+  "message.infiniteinventory.jei_transferred": "已把配方材料放进工作台，请点击结果槽取出成品",
+  "message.infiniteinventory.jei_transferred_many": "已把 %s 份配方材料摆进工作台，请点击结果槽取出成品",
+  "message.infiniteinventory.jei_missing_materials": "材料不足：无限背包和背包里缺少这个配方的材料",
+  "message.infiniteinventory.jei_cannot_fit": "这个配方无法放进 3×3 工作台"
 }

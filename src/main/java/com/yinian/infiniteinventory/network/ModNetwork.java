@@ -6,7 +6,7 @@ import net.minecraftforge.network.NetworkRegistry;
 import net.minecraftforge.network.simple.SimpleChannel;
 
 public final class ModNetwork {
-    private static final String PROTOCOL_VERSION = "2";
+    private static final String PROTOCOL_VERSION = "5";
 
     public static final SimpleChannel CHANNEL = NetworkRegistry.ChannelBuilder
             .named(new ResourceLocation(InfiniteInventoryMod.MODID, "main"))
@@ -40,5 +40,17 @@ public final class ModNetwork {
                 TogglePickupPacket::encode,
                 TogglePickupPacket::decode,
                 TogglePickupPacket::handle);
+        CHANNEL.registerMessage(id++, CraftRecipePacket.class,
+                CraftRecipePacket::encode,
+                CraftRecipePacket::decode,
+                CraftRecipePacket::handle);
+        CHANNEL.registerMessage(id++, JeiTransferRecipePacket.class,
+                JeiTransferRecipePacket::encode,
+                JeiTransferRecipePacket::decode,
+                JeiTransferRecipePacket::handle);
+        CHANNEL.registerMessage(id++, SyncJeiRecipesPacket.class,
+                SyncJeiRecipesPacket::encode,
+                SyncJeiRecipesPacket::decode,
+                SyncJeiRecipesPacket::handle);
     }
 }

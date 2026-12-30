@@ -29,6 +29,8 @@ public class InfiniteInventoryData {
 
     private int pages = 1;
     private final List<ItemStack> stacks = new ArrayList<>();
+    /** 内容变化计数：菜单用它判断“可合成配方列表”和当前页显示是否需要刷新。 */
+    private int modCount;
     /**
      * 拾取的掉落物是否直接进入无限背包。
      * true = 直接进入无限背包；false = 优先进入普通背包，普通背包满后再进入无限背包（默认）。
@@ -79,6 +81,10 @@ public class InfiniteInventoryData {
         return pages;
     }
 
+    public int getModCount() {
+        return modCount;
+    }
+
     public int getSlotCount() {
         return pages * SLOTS_PER_PAGE;
     }
@@ -97,6 +103,7 @@ public class InfiniteInventoryData {
         while (stacks.size() > targetSize) {
             stacks.remove(stacks.size() - 1);
         }
+        this.modCount++;
     }
 
     private void ensureSize(int slotCount) {
@@ -132,6 +139,7 @@ public class InfiniteInventoryData {
             return;
         }
         stacks.set(index, stack == null || stack.isEmpty() ? ItemStack.EMPTY : stack);
+        this.modCount++;
     }
 
     /** 从指定槽位取出最多 amount 个物品（等价于 Container#removeItem）。 */
@@ -147,6 +155,7 @@ public class InfiniteInventoryData {
         if (current.isEmpty()) {
             stacks.set(index, ItemStack.EMPTY);
         }
+        this.modCount++;
         return taken;
     }
 
@@ -179,6 +188,7 @@ public class InfiniteInventoryData {
             }
             existing.grow(move);
             remaining.shrink(move);
+            this.modCount++;
         }
 
         // 2. 放进第一个空格（一堆可能分到多个空格，但正常不超过 1 格）
@@ -188,6 +198,7 @@ public class InfiniteInventoryData {
                     int place = Math.min(remaining.getCount(), limit);
                     stacks.set(i, remaining.copyWithCount(place));
                     remaining.shrink(place);
+                    this.modCount++;
                 }
             }
         }
@@ -201,6 +212,7 @@ public class InfiniteInventoryData {
                     int place = Math.min(remaining.getCount(), limit);
                     stacks.set(i, remaining.copyWithCount(place));
                     remaining.shrink(place);
+                    this.modCount++;
                 }
             }
         }
@@ -261,6 +273,7 @@ public class InfiniteInventoryData {
                 stacks.set(slot, stack);
             }
         }
+        this.modCount++;
     }
 
     public void copyFrom(InfiniteInventoryData other) {
@@ -271,5 +284,6 @@ public class InfiniteInventoryData {
             this.stacks.add(stack.copy());
         }
         ensureSize(this.pages * SLOTS_PER_PAGE);
+        this.modCount++;
     }
 }

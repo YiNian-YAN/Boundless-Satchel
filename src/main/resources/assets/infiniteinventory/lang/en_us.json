@@ -27,5 +27,16 @@
   "gui.infiniteinventory.trash_short": "Drop to delete",
   "gui.infiniteinventory.trash_hint": "Place items here to destroy them; press Delete or Shift+Right-click an item to quick destroy",
   "gui.infiniteinventory.destroy_hint": "Shift+RMB / Delete: quick destroy",
-  "gui.infiniteinventory.inventory": "Inventory"
+  "gui.infiniteinventory.inventory": "Inventory",
+  "gui.infiniteinventory.crafting": "Crafting",
+  "gui.infiniteinventory.craftable": "Craftable",
+  "gui.infiniteinventory.recipe_prev": "Prev",
+  "gui.infiniteinventory.recipe_next": "Next",
+  "gui.infiniteinventory.recipe_empty": "No craftable recipes",
+  "gui.infiniteinventory.recipe_hint_once": "Left-click: place 1 set of ingredients; Shift+Left-click: fill as many sets as possible",
+  "gui.infiniteinventory.recipe_hint_take": "Click the result slot to take the item; Shift+click it to craft everything at once",
+  "message.infiniteinventory.jei_transferred": "Recipe ingredients placed into the workbench; click the result slot to take the crafted item",
+  "message.infiniteinventory.jei_transferred_many": "Placed materials for %s crafts into the workbench; click the result slot to take the crafted items",
+  "message.infiniteinventory.jei_missing_materials": "Not enough materials in the Infinite Backpack or inventory",
+  "message.infiniteinventory.jei_cannot_fit": "This recipe cannot fit in a 3×3 workbench"
 }

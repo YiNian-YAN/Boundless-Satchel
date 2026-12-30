@@ -16,6 +16,7 @@
     "ItemMixin",
     "ItemStackHandlerMixin",
     "ItemStackMixin",
+    "RandomLotteryEventsMixin",
     "ServerGamePacketListenerImplMixin",
     "ShulkerItemStackInvWrapperMixin",
     "SidedInvWrapperMixin",
