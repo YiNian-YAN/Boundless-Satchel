@@ -1,8 +1,6 @@
 # 无界行囊（Boundless Satchel）
 
-Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内置 3×3 工作台，并适配 JEI 配方查询与一键转移材料。
-
-> 模组展示名改为「无界行囊（Boundless Satchel）」，原名为 Infinite Inventory（无限背包）。内部 `modId` 仍保留 `infiniteinventory`，旧存档、配置和已有整合包可以直接升级。
+Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内置 3×3 工作台。
 
 | Minecraft | 加载器 | 模组版本 | 许可证 |
 | :---: | :---: | :---: | :---: |
@@ -26,7 +24,6 @@ Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内
 - **整理全部**：一键跨页排序合并，同类且 NBT 相同的可堆叠物品合并到一格。
 - **垃圾桶与快捷销毁**：把物品放进垃圾桶即可销毁，也可以在物品上按 Delete 或 Shift+右键 快速销毁。
 - **拾取去向随时切换**：默认「普通背包优先」（普通 36 格放满后才进入无限背包），也可切换为「直接进入无限背包」。选择按玩家存档保存，死亡后保持不变。
-- **兼容「茉莉的随机效果 3.0」**：检测到 `random_lottery` 时，跳过它每个服务器 tick 对玩家背包的 64 堆叠截断与外置暂存逻辑，避免从无限背包取出超过 64 个物品后被拆成多组 64；未安装该模组时不生效。
 
 ## 操作
 
@@ -50,25 +47,12 @@ Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内
 ## 兼容性说明
 
 - **JEI**：客户端安装 JEI 后，可在 JEI 配方界面查看配方并使用「+」将材料转移进无限背包内置工作台。
-- **茉莉的随机效果（random_lottery）**：本模组会自动跳过它的玩家背包堆叠上限截断逻辑，其余随机效果不受影响。
 - **MouseTweaks**：在无限背包界面内禁用滚轮批量移动物品，避免筛选视图下发生槽位错位。
 
 ## 版本支持
 
 - Minecraft 1.20.1 + Forge 47.x
 - Fabric、NeoForge 及其他 Minecraft 版本暂未适配。
-
-## 从源码构建
-
-需要 JDK 17：
-
-```bash
-git clone https://github.com/YiNian-YAN/InfiniteInventory.git
-cd InfiniteInventory
-./gradlew build        # Windows 使用 gradlew.bat build
-```
-
-构建产物位于 `build/libs/Boundless Satchel-<版本>-Forge-1.20.1.jar`。
 
 ## 开源许可
 
@@ -88,7 +72,6 @@ cd InfiniteInventory
 - **JEI integration**: use the `+` button next to a JEI recipe to move its ingredients into the built-in crafting grid; missing materials hide the transfer button; Shift + Left Click `+` moves as many sets as possible.
 - **Search, category filter, sort all, trash and quick destroy**.
 - **Pickup destination toggle**: by default the normal inventory fills up first, then items overflow into the infinite backpack; it can be switched to send loot straight into the infinite backpack. The choice is saved per player and persists after death.
-- **Molly's Random Effects (`random_lottery`) compatibility**: skips its per-tick 64-stack cap and overstack stash logic so stacks taken from the infinite backpack are not split into 64-sized stacks.
 
 Press **K** to open the backpack, **M** to toggle pickup destination, **Shift + Left Click** to transfer items, **Delete** / **Shift + Right Click** to destroy items.
 
