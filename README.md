@@ -1,16 +1,18 @@
-# Infinite Inventory（无限背包）
+# 无界行囊（Boundless Satchel）
 
 Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内置 3×3 工作台，并适配 JEI 配方查询与一键转移材料。
 
+> 模组展示名改为「无界行囊（Boundless Satchel）」，原名为 Infinite Inventory（无限背包）。内部 `modId` 仍保留 `infiniteinventory`，旧存档、配置和已有整合包可以直接升级。
+
 | Minecraft | 加载器 | 模组版本 | 许可证 |
 | :---: | :---: | :---: | :---: |
-| 1.20.1 | Forge 47+ | 1.2.9 | GPL-3.0 |
+| 1.20.1 | Forge 47+ | 1.2.10 | GPL-3.0 |
 
 ## 下载与安装
 
 1. 安装 Minecraft 1.20.1 和 Forge 47.x（开发与测试环境为 Forge 47.4.20）。
-2. 前往 [Releases](../../releases/latest) 下载 `infiniteinventory-1.2.9-Forge-1.20.1.jar`，放入游戏目录的 `mods` 文件夹。
-3. 启动游戏，进入世界后按 **K** 打开无限背包。联机时客户端和服务端都需要安装；JEI 配方材料转移需要客户端安装 JEI。
+2. 前往 [Releases](../../releases/latest) 下载 `infiniteinventory-1.2.10-Forge-1.20.1.jar`，放入游戏目录的 `mods` 文件夹。
+3. 启动游戏，进入世界后按 **K** 打开无界行囊。联机时客户端和服务端都需要安装；JEI 配方材料转移需要客户端安装 JEI。
 
 ## 功能
 
@@ -39,7 +41,7 @@ Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内
 | 快捷销毁物品 | Delete 或 Shift + 右键 |
 | 翻页 | 界面内的 首页 / 上一页 / 下一页 / 末页 按钮 |
 
-所有按键都可在「选项 → 控制 → 按键绑定 → 无限背包」中修改。
+所有按键都可在「选项 → 控制 → 按键绑定 → 无界行囊」中修改。
 
 ## 配置
 
@@ -76,7 +78,7 @@ cd InfiniteInventory
 
 ## English
 
-**Infinite Inventory** is a Minecraft 1.20.1 Forge mod that adds a paginated, effectively unlimited backpack, global infinite item stacking and a built-in 3×3 crafting grid, with JEI recipe support.
+**Boundless Satchel**（无界行囊，formerly Infinite Inventory）is a Minecraft 1.20.1 Forge mod that adds a paginated, effectively unlimited backpack, global infinite item stacking and a built-in 3×3 crafting grid, with JEI recipe support. The internal mod ID remains `infiniteinventory` for save and config compatibility.
 
 - **Paginated infinite backpack**: 54 slots per page, unlimited pages.
 - **Global infinite stacking**: item stacks up to ~1.07 billion in the player inventory, chests, hoppers, furnaces and modded containers.

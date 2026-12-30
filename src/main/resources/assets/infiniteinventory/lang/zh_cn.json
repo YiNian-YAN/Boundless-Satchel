@@ -1,12 +1,12 @@
 {
-  "container.infiniteinventory.title": "无限背包",
-  "key.categories.infiniteinventory": "无限背包",
-  "key.infiniteinventory.open": "打开无限背包",
+  "container.infiniteinventory.title": "无界行囊",
+  "key.categories.infiniteinventory": "无界行囊",
+  "key.infiniteinventory.open": "打开无界行囊",
   "key.infiniteinventory.toggle_pickup": "切换掉落物拾取去向",
-  "gui.infiniteinventory.pickup_infinite": "拾取去向：直接进无限背包",
+  "gui.infiniteinventory.pickup_infinite": "拾取去向：直接进无界行囊",
   "gui.infiniteinventory.pickup_player": "拾取去向：普通背包优先",
-  "message.infiniteinventory.pickup_infinite": "掉落物拾取去向：直接进入无限背包",
-  "message.infiniteinventory.pickup_player": "掉落物拾取去向：普通背包优先，满了自动进入无限背包",
+  "message.infiniteinventory.pickup_infinite": "掉落物拾取去向：直接进入无界行囊",
+  "message.infiniteinventory.pickup_player": "掉落物拾取去向：普通背包优先，满了自动进入无界行囊",
   "gui.infiniteinventory.first": "首页",
   "gui.infiniteinventory.prev": "上一页",
   "gui.infiniteinventory.next": "下一页",
@@ -37,6 +37,6 @@
   "gui.infiniteinventory.recipe_hint_take": "再点击结果槽取成品；Shift+结果槽：一次合成全部",
   "message.infiniteinventory.jei_transferred": "已把配方材料放进工作台，请点击结果槽取出成品",
   "message.infiniteinventory.jei_transferred_many": "已把 %s 份配方材料摆进工作台，请点击结果槽取出成品",
-  "message.infiniteinventory.jei_missing_materials": "材料不足：无限背包和背包里缺少这个配方的材料",
+  "message.infiniteinventory.jei_missing_materials": "材料不足：无界行囊和背包里缺少这个配方的材料",
   "message.infiniteinventory.jei_cannot_fit": "这个配方无法放进 3×3 工作台"
 }

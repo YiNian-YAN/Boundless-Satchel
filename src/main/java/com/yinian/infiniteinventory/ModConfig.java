@@ -21,10 +21,10 @@ public final class ModConfig {
 
     public static final ForgeConfigSpec.EnumValue<PickupDestination> PICKUP_DESTINATION = BUILDER
             .comment(
-                    "拾取去向的默认值（仅作为新玩家的初始设置；游戏内按 M 键或点击无限背包界面按钮可随时切换，选择会记入玩家存档，死亡后保持不变）。",
-                    "PLAYER_INVENTORY = 优先进入玩家普通背包，普通背包满后自动进入无限背包（默认）",
-                    "INFINITE_BACKPACK = 自动进入无限背包",
-                    "Drop pickup destination: PLAYER_INVENTORY (default, normal inventory first, then infinite backpack when full) or INFINITE_BACKPACK."
+                    "拾取去向的默认值（仅作为新玩家的初始设置；游戏内按 M 键或点击无界行囊界面按钮可随时切换，选择会记入玩家存档，死亡后保持不变）。",
+                    "PLAYER_INVENTORY = 优先进入玩家普通背包，普通背包满后自动进入无界行囊（默认）",
+                    "INFINITE_BACKPACK = 自动进入无界行囊",
+                    "Drop pickup destination: PLAYER_INVENTORY (default, normal inventory first, then Boundless Satchel when full) or INFINITE_BACKPACK."
             )
             .defineEnum("pickupDestination", PickupDestination.PLAYER_INVENTORY);
 
