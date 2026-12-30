@@ -39,7 +39,8 @@ public final class ModEvents {
     @SubscribeEvent
     public static void attachCapabilities(AttachCapabilitiesEvent<Entity> event) {
         if (event.getObject() instanceof Player) {
-            event.addCapability(InfiniteInventoryMod.id("infinite_inventory"), new InfiniteInventoryProvider());
+            // 沿用旧版能力键，确保从 1.2.10 及更早版本升级时仍能读到玩家原有的无界行囊数据
+            event.addCapability(InfiniteInventoryMod.legacyId("infinite_inventory"), new InfiniteInventoryProvider());
         }
     }
 

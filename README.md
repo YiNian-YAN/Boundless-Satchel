@@ -4,13 +4,14 @@ Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内
 
 | Minecraft | 加载器 | 模组版本 | 许可证 |
 | :---: | :---: | :---: | :---: |
-| 1.20.1 | Forge 47+ | 1.2.10 | GPL-3.0 |
+| 1.20.1 | Forge 47+ | 1.3.0 | GPL-3.0 |
 
 ## 下载与安装
 
 1. 安装 Minecraft 1.20.1 和 Forge 47.x（开发与测试环境为 Forge 47.4.20）。
-2. 前往 [Releases](../../releases/latest) 下载最新版 `Boundless Satchel` 的 Forge 1.20.1 模组 jar，放入游戏目录的 `mods` 文件夹。
-3. 启动游戏，进入世界后按 **K** 打开无界行囊。联机时客户端和服务端都需要安装；JEI 配方材料转移需要客户端安装 JEI。
+2. 前往 [Releases](../../releases/latest) 下载最新版 `Boundless Satchel` 的 Forge 1.20.1 模组 jar。
+3. 从旧版升级时，先删除 `mods` 里的旧版 jar 再放入新版。模组 ID 已从 `infiniteinventory` 改为 `boundless_satchel`，新旧两个 jar 不能同时存在；旧存档中的无界行囊物品与原有配置文件会继续兼容读取。
+4. 启动游戏，进入世界后按 **K** 打开无界行囊。联机时客户端和服务端都需要安装；JEI 配方材料转移需要客户端安装 JEI。
 
 ## 功能
 
@@ -62,7 +63,7 @@ Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内
 
 ## English
 
-**Boundless Satchel**（无界行囊，formerly Infinite Inventory）is a Minecraft 1.20.1 Forge mod that adds a paginated, effectively unlimited backpack, global infinite item stacking and a built-in 3×3 crafting grid, with JEI recipe support. The internal mod ID remains `infiniteinventory` for save and config compatibility.
+**Boundless Satchel**（无界行囊，formerly Infinite Inventory）is a Minecraft 1.20.1 Forge mod that adds a paginated, effectively unlimited backpack, global infinite item stacking and a built-in 3×3 crafting grid, with JEI recipe support. The internal mod ID is `boundless_satchel` (renamed from `infiniteinventory`); existing saves and the old config file remain compatible.
 
 - **Paginated infinite backpack**: 54 slots per page, unlimited pages.
 - **Global infinite stacking**: item stacks up to ~1.07 billion in the player inventory, chests, hoppers, furnaces and modded containers.
@@ -75,7 +76,7 @@ Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内
 
 Press **K** to open the backpack, **M** to toggle pickup destination, **Shift + Left Click** to transfer items, **Delete** / **Shift + Right Click** to destroy items.
 
-Download the latest jar from [Releases](../../releases/latest) and put it in your `mods` folder. Requires Minecraft 1.20.1 and Forge 47+.
+Download the latest jar from [Releases](../../releases/latest) and put it in your `mods` folder. Requires Minecraft 1.20.1 and Forge 47+. When upgrading from 1.2.x, remove the old jar first: the mod ID changed from `infiniteinventory` to `boundless_satchel`, so the old and new jars must not be installed together. Existing saves and the old config file remain compatible.
 
 Build from source with JDK 17: `./gradlew build`.
 

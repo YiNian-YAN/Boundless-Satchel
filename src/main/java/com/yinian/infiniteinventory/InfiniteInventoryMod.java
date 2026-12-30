@@ -16,7 +16,9 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
  */
 @Mod(InfiniteInventoryMod.MODID)
 public class InfiniteInventoryMod {
-    public static final String MODID = "infiniteinventory";
+    public static final String MODID = "boundless_satchel";
+    /** 旧版 modId，仅用于兼容读取旧存档中的能力数据，避免升级后丢失无界行囊里的物品。 */
+    public static final String LEGACY_MODID = "infiniteinventory";
 
     public InfiniteInventoryMod() {
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON,
@@ -31,5 +33,9 @@ public class InfiniteInventoryMod {
 
     public static ResourceLocation id(String path) {
         return new ResourceLocation(MODID, path);
+    }
+
+    public static ResourceLocation legacyId(String path) {
+        return new ResourceLocation(LEGACY_MODID, path);
     }
 }
