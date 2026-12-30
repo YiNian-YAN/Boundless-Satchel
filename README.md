@@ -11,7 +11,7 @@ Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内
 ## 下载与安装
 
 1. 安装 Minecraft 1.20.1 和 Forge 47.x（开发与测试环境为 Forge 47.4.20）。
-2. 前往 [Releases](../../releases/latest) 下载 `Boundless Satchel-1.2.10-Forge-1.20.1.jar`，放入游戏目录的 `mods` 文件夹。
+2. 前往 [Releases](../../releases/latest) 下载最新版 `Boundless Satchel` 的 Forge 1.20.1 模组 jar，放入游戏目录的 `mods` 文件夹。
 3. 启动游戏，进入世界后按 **K** 打开无界行囊。联机时客户端和服务端都需要安装；JEI 配方材料转移需要客户端安装 JEI。
 
 ## 功能
