@@ -42,7 +42,7 @@ Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内
 
 ## 配置
 
-`config/infiniteinventory-common.toml` 中的 `pickupDestination` 仅作为新玩家的初始拾取去向（默认 `PLAYER_INVENTORY`，即优先普通背包）；玩家在局内切换后以各自的存档设置为准，死亡后不会重置。
+配置文件中的 `pickupDestination` 仅作为新玩家的初始拾取去向（默认 `PLAYER_INVENTORY`，即优先普通背包）；玩家在局内切换后以各自的存档设置为准，死亡后不会重置。
 
 ## 兼容性说明
 
@@ -62,7 +62,7 @@ Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内
 
 ## English
 
-**Boundless Satchel**（无界行囊，formerly Infinite Inventory）is a Minecraft 1.20.1 Forge mod that adds a paginated, effectively unlimited backpack, global infinite item stacking and a built-in 3×3 crafting grid, with JEI recipe support. The internal mod ID is `boundless_satchel` (renamed from `infiniteinventory`); existing saves and the old config file remain compatible.
+**Boundless Satchel**（无界行囊）is a Minecraft 1.20.1 Forge mod that adds a paginated, effectively unlimited backpack, global infinite item stacking and a built-in 3×3 crafting grid, with JEI recipe support. The mod ID is `boundless_satchel`; existing saves remain compatible.
 
 - **Paginated infinite backpack**: 54 slots per page, unlimited pages.
 - **Global infinite stacking**: item stacks up to ~1.07 billion in the player inventory, chests, hoppers, furnaces and modded containers.
@@ -75,7 +75,7 @@ Minecraft 1.20.1 Forge 模组：分页式无限背包 + 全局无限堆叠 + 内
 
 Press **K** to open the backpack, **M** to toggle pickup destination, **Shift + Left Click** to transfer items, **Delete** / **Shift + Right Click** to destroy items.
 
-Download the latest jar from [Releases](../../releases/latest) and put it in your `mods` folder. Requires Minecraft 1.20.1 and Forge 47+. When upgrading from 1.2.x, remove the old jar first: the mod ID changed from `infiniteinventory` to `boundless_satchel`, so the old and new jars must not be installed together. Existing saves and the old config file remain compatible.
+Download the latest jar from [Releases](../../releases/latest) and put it in your `mods` folder. Requires Minecraft 1.20.1 and Forge 47+. When upgrading from an older version, remove the old jar first so that two versions are not installed at the same time. Existing saves remain compatible.
 
 Build from source with JDK 17: `./gradlew build`.
 
